@@ -135,6 +135,9 @@ export default function DisplayPage() {
                                 />
                             </div>
                         </div>
+                        <div className='page-url'>
+                            Link zur Quellseite: <a href={`/pages/html/AP1_Lernzettel_${pageNum}.html`}><b>{`/pages/html/AP1_Lernzettel_${pageNum}.html`}</b></a>
+                        </div>
                     </div>
                 )}
             </div>

@@ -263,7 +263,7 @@ Anzahl von Dezimalstellen.
 
 Buchstaben
 
-    Beispiele: A, b, Я. Zeichen, die keine Zahlen sind, aber in
+    Beispiele: A, B, C. Zeichen, die keine Zahlen sind, aber in
     manchen Zahlensystemen verwendet werden.
 
 Wichtige Zahlensysteme
